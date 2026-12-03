@@ -30,7 +30,7 @@ int primePalindrome(int n) {
 
             }
 
-            if(isPalindrome(n) && isPrime(n)){
+            if(isPrime(n) && isPalindrome(n)){
                 return n;
             }
             n++;
